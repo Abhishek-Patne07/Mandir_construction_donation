@@ -1,0 +1,87 @@
+.contact_container {
+    height: 100vh;
+    margin: 0;
+    padding: 0;
+    background-color: rgb(240, 130, 102);
+
+}
+
+
+.back-btn {
+    padding: 25px 50px;
+    font-size: 1rem;
+    cursor: pointer;
+    border: none;
+    color: #f9f9fa;
+    transition: background-color 0.3s;
+}
+
+.contact_container {
+  min-height: 100vh;
+  background-color: rgb(240, 130, 102);
+  padding: 30px;
+}
+
+
+
+.contact_content {
+  max-width: 800px;
+  margin: 30px auto;
+  background: #fff;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+.contact_content h1 {
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+.blessing {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.contact_info p {
+  font-size: 16px;
+  margin: 5px 0;
+}
+
+.contact-form {
+  margin-top: 25px;
+}
+
+.contact-form h2 {
+  margin-bottom: 10px;
+}
+
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 12px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+.send-btn {
+  width: 100%;
+  padding: 12px;
+  background-color: green;
+  color: white;
+  border: none;
+  font-size: 16px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.send-btn:hover {
+  background-color: darkgreen;
+}
+
+.thank_you {
+  margin-top: 20px;
+  text-align: center;
+  font-weight: bold;
+}

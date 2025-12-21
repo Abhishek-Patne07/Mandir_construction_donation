@@ -1,0 +1,22 @@
+.donation-container {
+    min-height: 100vh;/* full page */
+    display: flex;
+    flex-direction: column;
+    justify-content: center; /* vertical center */
+    align-items: center; /* horizontal center */
+    text-align: center;
+    padding-top: 60px; /* navbar height */
+    background-color: rgb(240, 130, 102);
+}
+
+.donation-container h1 {
+    font-size: 3rem;
+    margin-bottom: 15px;
+    color: rgb(50, 51, 9);
+}
+
+.donation-container p {
+    font-size: 1.2rem;
+    max-width: 600px;
+    color: rgb(206, 32, 32);
+}

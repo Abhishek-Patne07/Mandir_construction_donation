@@ -1,0 +1,22 @@
+.logo {
+    font-size: 1.2rem;
+    font-weight: bold;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+}
+
+.nav-links li a {
+    cursor: pointer;
+    font-size: 1rem;
+    text-decoration: none; /* remove underline */
+    color: inherit;         /* remove default blue color */
+    transition: color 0.3s;
+}
+
+.nav-links li a:hover {
+    color: #ffd54f;
+}
