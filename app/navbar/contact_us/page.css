@@ -8,13 +8,13 @@
 
 
 .back-btn {
-    padding: 25px 50px;
-    font-size: 1rem;
-    cursor: pointer;
-    border: none;
-    color: #f9f9fa;
-    transition: background-color 0.3s;
+  align-self: flex-start;
+  background: none;
+  border: none;
+  font-size: 16px;
+  cursor: pointer;
 }
+
 
 .contact_container {
   min-height: 100vh;

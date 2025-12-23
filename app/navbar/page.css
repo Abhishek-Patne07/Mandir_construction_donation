@@ -1,6 +1,22 @@
+.navbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 40px;
+    background: transparent;
+    box-shadow: none;
+    z-index: 1000;
+}
+
 .logo {
     font-size: 1.2rem;
     font-weight: bold;
+    color: #fff;
 }
 
 .nav-links {
@@ -12,11 +28,11 @@
 .nav-links li a {
     cursor: pointer;
     font-size: 1rem;
-    text-decoration: none; /* remove underline */
-    color: inherit;         /* remove default blue color */
+    text-decoration: none;
+    color: #fff;
     transition: color 0.3s;
 }
 
 .nav-links li a:hover {
-    color: #ffd54f;
+    color: #ffd23d;
 }
