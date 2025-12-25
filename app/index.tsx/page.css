@@ -57,7 +57,10 @@
 }
 
 
-/* 🔹 NORMAL CONTENT */
-.donation-content {
-    padding: 80px 20px;
+.donation-footer {
+  min-height: 50vh;
+
+  display: flex;
+  justify-content: center;
+  align-items: stretch;
 }

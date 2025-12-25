@@ -1,4 +1,5 @@
 import Navbar from "../navbar/page";
+import Footer from "../footer/page";
 import "./page.css";
 
 export default function Index() {
@@ -17,7 +18,7 @@ export default function Index() {
           </p>
         </section>
 
-        {/* 🔹 NEW 50vh COMPONENT */}
+        {/* 🔹 50vh MID */}
         <section className="donation-mid">
           <h2>Why Donate?</h2>
           <p>
@@ -25,10 +26,9 @@ export default function Index() {
           </p>
         </section>
 
-        {/* 🔹 Remaining Content */}
-        <section className="donation-content">
-          <h2>About Donation</h2>
-          <p>Yahan baaki website ka content aayega...</p>
+        {/* 🔹 FOOTER FULL SECTION */}
+        <section className="donation-footer">
+          <Footer />
         </section>
 
       </div>
